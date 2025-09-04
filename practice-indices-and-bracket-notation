@@ -1,13 +1,47 @@
 //Task 1:
-let bookShelf = []
+let bookShelf = [
+    ['Six of Crows','Crooked Kingdom','Lessons in Chemisty'], //Row 1: index 0
+    ['Fourth Wing','Iron Flame','Onyx Storm'], //Row 2: index 1
+    ['Ariadne','Circe','The Song of Achilles'] //Row 3: index 2
+];
 
 //Task 2:
-console.log(bookShelf[0][0],bookShelf[0][1], etc...);
+console.log("The books in my bookshelf are:", bookShelf[0][0] + ",",
+    bookShelf[0][1] + ",",
+    bookShelf[0][2] + ",",
+    bookShelf[1][0] + ",",
+    bookShelf[1][1] + ",",
+    bookShelf[1][2] + ",",
+    bookShelf[2][0] + ",",
+    bookShelf[2][1] + ", and",
+    bookShelf[2][2] + "!"
+);
 
 //Task 3:
-let shelfRow =
-let book =
-console.log(bookShelf[shelfRow][book]);
+let row = 0;
+let item = 0;
+console.log("One book in my library is", bookShelf[row][item]); //indices @ 0,0
+item = 1;
+console.log("Another book is", bookShelf[row][item]); //indices @ 0,1
+item =2;
+console.log("Another book is", bookShelf[row][item]); //indices @ 0,2
+row = 1;
+item = 0;
+console.log("Another book is", bookShelf[row][item]); //indices @ 1,0
+item = 1;
+console.log("Another book is", bookShelf[row][item]); //indices @ 1,1
+item = 2;
+console.log("Another book is", bookShelf[row][item]); //indices @ 1,2
+row = 2;
+item = 0;
+console.log("Another book is", bookShelf[row][item]); //indices @ 2,0
+item = 1;
+console.log("Another book is", bookShelf[row][item]); //indices @ 2,1
+item = 2;
+console.log("Another book is", bookShelf[row][item]); //indices @ 2,2
 
 //Task 4:
-for (let i = 1; i < bookShelf.length);
+row = 1; 
+for (let j = 0; j<bookShelf[row].length; j++) { //makes it so the item increases by increments of 1, starting from 0.
+    console.log(bookShelf[row][j], "is on the second shelf!");
+} 
